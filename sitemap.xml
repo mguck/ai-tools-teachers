@@ -1,9 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://ai.webtools3.com/</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://ai.webtools3.com/ai-tools-for-teachers-statistics.html</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://ai.webtools3.com/methodology.html</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://ai.webtools3.com/about.html</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://ai.webtools3.com/authors/editor.html</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://ai.webtools3.com/contact.html</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://ai.webtools3.com/</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://ai.webtools3.com/ai-tools/</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ai.webtools3.com/lesson-plans/</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ai.webtools3.com/education-data/</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ai.webtools3.com/ai-tools-for-teachers-statistics.html</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://ai.webtools3.com/ai-tools/best-ai-tools-for-teachers.html</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://ai.webtools3.com/ai-tools/chatgpt-vs-gemini-for-teachers.html</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://ai.webtools3.com/lesson-plans/5e-lesson-plan-template.html</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://ai.webtools3.com/lesson-plans/differentiated-instruction-template.html</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://ai.webtools3.com/lesson-plans/unit-plan-template.html</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://ai.webtools3.com/lesson-plans/daily-lesson-plan-template.html</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://ai.webtools3.com/education-data/teacher-shortage-2026.html</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://ai.webtools3.com/education-data/student-teacher-ratio.html</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://ai.webtools3.com/education-data/how-teachers-spend-time.html</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://ai.webtools3.com/about.html</loc><lastmod>2026-12-06</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://ai.webtools3.com/methodology.html</loc><lastmod>2026-12-06</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://ai.webtools3.com/authors/editor.html</loc><lastmod>2026-12-06</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://ai.webtools3.com/contact.html</loc><lastmod>2026-12-06</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://ai.webtools3.com/privacy.html</loc><lastmod>2026-12-06</lastmod><changefreq>yearly</changefreq><priority>0.2</priority></url>
+  <url><loc>https://ai.webtools3.com/terms.html</loc><lastmod>2026-12-06</lastmod><changefreq>yearly</changefreq><priority>0.2</priority></url>
 </urlset>
